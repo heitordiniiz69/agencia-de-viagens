@@ -1,0 +1,659 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ELI EXPEDIÇÕES | Viva novas experiências</title>
+
+    <meta name="description" content="Descubra destinos incríveis, cachoeiras, trilhas e experiências inesquecíveis com a Eli Expedições.">
+
+    <meta name="theme-color" content="#ed641d">
+
+    <meta property="og:title" content="ELI EXPEDIÇÕES">
+    <meta property="og:description" content="Sua próxima aventura começa aqui.">
+    <meta property="og:type" content="website">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- CABEÇALHO -->
+
+    <header class="header">
+
+        <div class="container nav-container">
+
+            <a href="#inicio" class="logo">
+                <span class="logo-icon">E</span>
+
+                <span class="logo-text">
+                    ELI
+                    <strong>EXPEDIÇÕES</strong>
+                    <small>VIAGENS & EXPERIÊNCIAS</small>
+                </span>
+            </a>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu">
+                ☰
+            </button>
+
+            <nav class="navigation" id="navigation">
+
+                <a href="#inicio">Início</a>
+                <a href="#destinos">Destinos</a>
+                <a href="#pacotes">Pacotes</a>
+                <a href="#sobre">Sobre nós</a>
+                <a href="#contato">Contato</a>
+
+                <a href="#pacotes" class="nav-button">
+                    Explorar viagens ↗
+                </a>
+
+            </nav>
+
+        </div>
+
+    </header>
+
+
+    <main>
+
+        <!-- BANNER PRINCIPAL -->
+
+        <section class="hero" id="inicio">
+
+            <div class="hero-overlay"></div>
+
+            <div class="container hero-content">
+
+                <span class="hero-label">
+                    ✦ DESCUBRA O MUNDO COM A GENTE
+                </span>
+
+                <h1>
+                    Sua próxima<br>
+                    grande aventura<br>
+                    <em>começa aqui.</em>
+                </h1>
+
+                <p>
+                    Descubra lugares incríveis, viva novas experiências
+                    e transforme cada viagem em uma história inesquecível.
+                </p>
+
+                <div class="hero-buttons">
+
+                    <a href="#pacotes" class="button-primary">
+                        Explorar destinos ↗
+                    </a>
+
+                    <a href="#sobre" class="button-secondary">
+                        Conheça a Eli
+                    </a>
+
+                </div>
+
+            </div>
+
+            <div class="hero-bottom">
+                <span>VIAGENS • NATUREZA • EXPERIÊNCIAS</span>
+                <span>EXPLORE SEM LIMITES ↓</span>
+            </div>
+
+        </section>
+
+
+        <!-- PESQUISA -->
+
+        <section class="search-section">
+
+            <div class="container search-container">
+
+                <div class="search-title">
+                    <span>ENCONTRE SUA PRÓXIMA VIAGEM</span>
+                    <h3>Para onde vamos?</h3>
+                </div>
+
+                <div class="search-input">
+
+                    <span>⌕</span>
+
+                    <input
+                        type="search"
+                        id="searchDestination"
+                        placeholder="Digite um destino..."
+                    >
+
+                </div>
+
+                <a href="#pacotes" class="button-dark">
+                    Buscar viagens →
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- DESTINOS -->
+
+        <section class="section destinations" id="destinos">
+
+            <div class="container">
+
+                <div class="section-header">
+
+                    <div>
+                        <span class="section-label">
+                            ✦ LUGARES INCRÍVEIS
+                        </span>
+
+                        <h2>
+                            Destinos que<br>
+                            <em>encantam.</em>
+                        </h2>
+                    </div>
+
+                    <p>
+                        Explore paisagens extraordinárias e conheça
+                        lugares que merecem fazer parte das suas melhores memórias.
+                    </p>
+
+                </div>
+
+
+                <div class="destination-grid">
+
+                    <article class="destination-card destination-large">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=1000&q=85"
+                            alt="Paisagem de montanhas e lago"
+                            loading="lazy"
+                        >
+
+                        <div class="destination-info">
+                            <span>BRASIL</span>
+                            <h3>Natureza e montanhas</h3>
+                            <a href="#pacotes">Descobrir destino ↗</a>
+                        </div>
+
+                    </article>
+
+
+                    <article class="destination-card">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=800&q=85"
+                            alt="Praia tropical de águas azuis"
+                            loading="lazy"
+                        >
+
+                        <div class="destination-info">
+                            <span>PRAIAS</span>
+                            <h3>Paraísos tropicais</h3>
+                            <a href="#pacotes">Descobrir destino ↗</a>
+                        </div>
+
+                    </article>
+
+
+                    <article class="destination-card">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=85"
+                            alt="Montanhas sob céu estrelado"
+                            loading="lazy"
+                        >
+
+                        <div class="destination-info">
+                            <span>AVENTURA</span>
+                            <h3>Experiências únicas</h3>
+                            <a href="#pacotes">Descobrir destino ↗</a>
+                        </div>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- PACOTES -->
+
+        <section class="section packages" id="pacotes">
+
+            <div class="container">
+
+                <div class="section-header">
+
+                    <div>
+                        <span class="section-label">
+                            ✦ ESCOLHA SUA EXPERIÊNCIA
+                        </span>
+
+                        <h2>
+                            Próximas <em>expedições.</em>
+                        </h2>
+                    </div>
+
+                    <p>
+                        Encontre sua próxima aventura entre nossos
+                        roteiros e experiências selecionadas.
+                    </p>
+
+                </div>
+
+
+                <!-- FILTROS -->
+
+                <div class="filters">
+
+                    <input
+                        type="search"
+                        id="filterName"
+                        placeholder="Pesquisar destino..."
+                    >
+
+                    <select id="filterCategory">
+                        <option value="">Todas as categorias</option>
+                        <option value="Cachoeiras">Cachoeiras</option>
+                        <option value="Trilhas">Trilhas</option>
+                        <option value="Aventura">Aventura</option>
+                        <option value="Praias">Praias</option>
+                    </select>
+
+                    <select id="filterPrice">
+                        <option value="">Todos os preços</option>
+                        <option value="180">Até R$ 180</option>
+                        <option value="220">Até R$ 220</option>
+                        <option value="300">Até R$ 300</option>
+                    </select>
+
+                    <button id="clearFilters">
+                        Limpar filtros ↺
+                    </button>
+
+                </div>
+
+
+                <div class="package-grid" id="packageGrid">
+
+                    <!-- OS PACOTES SERÃO INSERIDOS PELO JAVASCRIPT -->
+
+                </div>
+
+                <div id="emptyMessage" class="empty-message" hidden>
+                    <h3>Nenhum pacote encontrado.</h3>
+                    <p>Tente pesquisar outro destino.</p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- SOBRE -->
+
+        <section class="about" id="sobre">
+
+            <div class="about-image"></div>
+
+            <div class="about-content">
+
+                <span class="section-label light-label">
+                    ✦ CONHEÇA A ELI EXPEDIÇÕES
+                </span>
+
+                <h2>
+                    Não vendemos<br>
+                    apenas viagens.<br>
+                    <em>Criamos memórias.</em>
+                </h2>
+
+                <p>
+                    Acreditamos que viajar é muito mais do que conhecer
+                    um lugar. É viver momentos, descobrir novas culturas,
+                    fazer amizades e colecionar histórias.
+                </p>
+
+                <a href="#contato" class="button-primary">
+                    Viaje com a gente ↗
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- DIFERENCIAIS -->
+
+        <section class="section benefits">
+
+            <div class="container">
+
+                <div class="center-heading">
+
+                    <span class="section-label">
+                        ✦ POR QUE ESCOLHER A ELI?
+                    </span>
+
+                    <h2>
+                        Sua experiência merece<br>
+                        <em>ser especial.</em>
+                    </h2>
+
+                </div>
+
+
+                <div class="benefit-grid">
+
+                    <article class="benefit-card">
+                        <span>✈</span>
+                        <h3>Destinos selecionados</h3>
+                        <p>
+                            Roteiros especiais para descobrir
+                            lugares incríveis.
+                        </p>
+                    </article>
+
+                    <article class="benefit-card">
+                        <span>♡</span>
+                        <h3>Atendimento próximo</h3>
+                        <p>
+                            Nossa equipe acompanha você
+                            durante o planejamento da viagem.
+                        </p>
+                    </article>
+
+                    <article class="benefit-card">
+                        <span>✦</span>
+                        <h3>Experiências únicas</h3>
+                        <p>
+                            Cada viagem é uma oportunidade
+                            de viver algo inesquecível.
+                        </p>
+                    </article>
+
+                    <article class="benefit-card">
+                        <span>⌖</span>
+                        <h3>Organização</h3>
+                        <p>
+                            Informações claras para você
+                            aproveitar melhor sua experiência.
+                        </p>
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- DEPOIMENTOS -->
+
+        <section class="testimonials" id="depoimentos">
+
+            <div class="container">
+
+                <span class="section-label light-label">
+                    ✦ EXPERIÊNCIAS COMPARTILHADAS
+                </span>
+
+                <h2>
+                    Histórias que merecem<br>
+                    <em>ser lembradas.</em>
+                </h2>
+
+                <div class="testimonial-card">
+
+                    <div class="stars">★★★★★</div>
+
+                    <p>
+                        "Uma experiência maravilhosa! Lugares incríveis
+                        e momentos que vou guardar para sempre."
+                    </p>
+
+                    <strong>Depoimento ilustrativo</strong>
+
+                    <small>
+                        Exemplo demonstrativo — substituir por avaliação real.
+                    </small>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- CONTATO -->
+
+        <section class="contact-section" id="contato">
+
+            <div class="container contact-container">
+
+                <div>
+
+                    <span class="section-label light-label">
+                        ✦ VAMOS PLANEJAR SUA VIAGEM?
+                    </span>
+
+                    <h2>
+                        O próximo destino<br>
+                        pode ser <em>seu.</em>
+                    </h2>
+
+                    <p>
+                        Entre em contato com nossa equipe
+                        e descubra as próximas experiências.
+                    </p>
+
+                </div>
+
+                <a
+                    href="#"
+                    id="contactWhatsApp"
+                    class="button-primary"
+                    target="_blank"
+                    rel="noopener"
+                >
+                    Falar pelo WhatsApp ↗
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- RODAPÉ -->
+
+    <footer class="footer">
+
+        <div class="container footer-content">
+
+            <div>
+                <a href="#inicio" class="logo footer-logo">
+                    <span class="logo-icon">E</span>
+
+                    <span class="logo-text">
+                        ELI
+                        <strong>EXPEDIÇÕES</strong>
+                        <small>VIAGENS & EXPERIÊNCIAS</small>
+                    </span>
+                </a>
+
+                <p>
+                    Sua próxima história começa com uma viagem.
+                </p>
+
+            </div>
+
+            <div>
+                <h4>Navegação</h4>
+                <a href="#inicio">Início</a>
+                <a href="#destinos">Destinos</a>
+                <a href="#pacotes">Pacotes</a>
+                <a href="#sobre">Sobre nós</a>
+            </div>
+
+            <div>
+                <h4>Atendimento</h4>
+                <a id="footerWhatsApp" href="#">WhatsApp</a>
+                <a id="footerEmail" href="#">E-mail</a>
+                <a href="#contato">Contato</a>
+            </div>
+
+            <div>
+                <h4>Redes sociais</h4>
+                <a id="instagramLink" href="#" target="_blank" rel="noopener">Instagram ↗</a>
+                <a id="facebookLink" href="#" target="_blank" rel="noopener">Facebook ↗</a>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            © <span id="currentYear"></span> ELI EXPEDIÇÕES. Todos os direitos reservados.
+        </div>
+
+    </footer>
+
+
+    <!-- BOTÃO WHATSAPP -->
+
+    <a
+        href="#"
+        class="whatsapp-button"
+        id="floatingWhatsApp"
+        target="_blank"
+        rel="noopener"
+        aria-label="Falar pelo WhatsApp"
+    >
+        W
+    </a>
+
+
+    <!-- MODAL DETALHES -->
+
+    <dialog id="packageModal" class="modal">
+
+        <button id="closeModal" class="modal-close" aria-label="Fechar">
+            ×
+        </button>
+
+        <div id="modalContent"></div>
+
+    </dialog>
+
+
+    <!-- MODAL RESERVA -->
+
+    <dialog id="bookingModal" class="modal">
+
+        <button id="closeBooking" class="modal-close" aria-label="Fechar">
+            ×
+        </button>
+
+        <div class="booking-content">
+
+            <span class="section-label">
+                ✦ RESERVA DE VIAGEM
+            </span>
+
+            <h2>Solicite sua <em>reserva.</em></h2>
+
+            <p>
+                Preencha seus dados. Nossa equipe entrará em contato
+                para confirmar disponibilidade e condições.
+            </p>
+
+            <form id="bookingForm">
+
+                <input type="hidden" id="selectedPackage">
+
+                <label>
+                    Pacote escolhido
+                    <div id="selectedPackageName"></div>
+                </label>
+
+                <label>
+                    Data da viagem
+                    <select id="bookingDate" required>
+                        <option value="">Selecione uma data</option>
+                    </select>
+                </label>
+
+                <label>
+                    Nome completo
+                    <input type="text" id="customerName" required placeholder="Seu nome">
+                </label>
+
+                <label>
+                    Telefone
+                    <input type="tel" id="customerPhone" required placeholder="(00) 00000-0000">
+                </label>
+
+                <label>
+                    E-mail
+                    <input type="email" id="customerEmail" required placeholder="seuemail@email.com">
+                </label>
+
+                <label>
+                    Adultos
+                    <input type="number" id="adultCount" min="1" max="20" value="1" required>
+                </label>
+
+                <label>
+                    Crianças
+                    <input type="number" id="childCount" min="0" max="20" value="0">
+                </label>
+
+                <label>
+                    Observações
+                    <textarea id="bookingNotes" rows="3"></textarea>
+                </label>
+
+                <div class="booking-total">
+                    <span>Valor estimado</span>
+                    <strong id="bookingTotal">R$ 0,00</strong>
+                </div>
+
+                <p id="bookingError" role="alert"></p>
+
+                <button type="submit" class="button-primary full-button">
+                    Enviar solicitação ↗
+                </button>
+
+                <small>
+                    A solicitação não representa uma reserva confirmada.
+                    A disponibilidade e o valor serão confirmados pela agência.
+                </small>
+
+            </form>
+
+        </div>
+
+    </dialog>
+
+
+    <!-- NOTIFICAÇÃO -->
+
+    <div id="notification" class="notification" role="status"></div>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
